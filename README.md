@@ -1,4 +1,4 @@
-# 🔐 Crypter_one
+# 🔐 Cryptor_one
 
 Outil web pour Chiffrer et déchiffrer des messages, basé sur le **chiffre de César**.
 
@@ -6,7 +6,9 @@ Outil web pour Chiffrer et déchiffrer des messages, basé sur le **chiffre de C
 
 ## Aperçu
 
-Crypter_one est une application front-end légère, sans dépendance ni serveur. Elle fonctionne entièrement dans le navigateur.
+![](preview.png)
+
+Cryptor_one est une application front-end légère, sans dépendance ni serveur. Elle fonctionne entièrement dans le navigateur.
 
 - Entrez un message
 - Cliquez sur **Chiffrer** ou **Déchiffrer**
